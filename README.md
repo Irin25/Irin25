@@ -18,7 +18,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I'm a Computer Science and Engineering student at **St. Thomas Institute for Science and Technology (KTU)**, graduating in **2027**, with a strong interest in **Artificial Intelligence, Machine Learning, Deep Learning and Generative AI**.
 
@@ -34,7 +34,7 @@ I like taking a problem all the way to a working system: understanding it, build
 
 ---
 
-## 🧰 My Setup
+## My Setup
 
 <p>
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
@@ -44,7 +44,7 @@ I like taking a problem all the way to a working system: understanding it, build
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -77,7 +77,7 @@ I like taking a problem all the way to a working system: understanding it, build
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 🩻 RadiGen AI: Explainable, Personalised Chest X-ray Analysis and Reporting 
 ![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square) ![Target](https://img.shields.io/badge/Target-Apr%202027-blue?style=flat-square)
@@ -98,7 +98,7 @@ A real-time system that analyzes human behaviour from facial expressions and spe
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 I'm open to internships and collaborations in AI / ML. Reach me at **irinsujithjohn@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/irin-john-b50a18297).
 
