@@ -11,6 +11,9 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/irin-john-b50a18297"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:irinsujithjohn@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://leetcode.com/u/irinSujith/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode">
+</a>
 </p>
 
 ---
@@ -26,6 +29,7 @@ I like taking a problem all the way to a working system: understanding it, build
 | 🔭 **Currently building** | **RadiGen AI**, an explainable multimodal radiology assistant |
 | 🧠 **Currently learning** | LLM fine-tuning, RAG, and deep learning |
 | 💻 **Daily setup** | VS Code on **Windows** and **Linux** |
+| 🧩 **Coding practice** | [LeetCode](https://leetcode.com/u/irinSujith/) – 100+ problems solved |
 | ⚡ **Fun fact** | I teach models to read emotions from faces and voices, but I still can't read my own debug logs on the first try 😄 |
 
 ---
