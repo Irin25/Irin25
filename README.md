@@ -26,10 +26,10 @@ I like taking a problem all the way to a working system: understanding it, build
 
 | | |
 |---|---|
-| 🔭 **Currently building** | **RadiGen AI**, an explainable multimodal radiology assistant |
-| 🧠 **Currently learning** | LLM fine-tuning, RAG, and deep learning |
-| 💻 **Daily setup** | VS Code on **Windows** and **Linux** |
-| 🧩 **Coding practice** | [LeetCode](https://leetcode.com/u/irinSujith/) – 100+ problems solved |
+| **Currently building** | **RadiGen AI**, an explainable multimodal radiology assistant |
+| **Currently learning** | LLM fine-tuning, RAG, and deep learning |
+| **Daily setup** | VS Code on **Windows** and **Linux** |
+| **Coding practice** | [LeetCode](https://leetcode.com/u/irinSujith/) – 100+ problems solved |
 | ⚡ **Fun fact** | I teach models to read emotions from faces and voices, but I still can't read my own debug logs on the first try 😄 |
 
 ---
@@ -79,7 +79,7 @@ I like taking a problem all the way to a working system: understanding it, build
 
 ## Featured Projects
 
-### 🩻 RadiGen AI: Explainable, Personalised Chest X-ray Analysis and Reporting 
+### RadiGen AI: Explainable, Personalised Chest X-ray Analysis and Reporting 
 ![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square) ![Target](https://img.shields.io/badge/Target-Apr%202027-blue?style=flat-square)
 
 An AI system that pairs **Swin Transformers** with **LLMs** to analyze chest X-rays across 8 disease classes and generate visual **Grad-CAM** heatmaps.
@@ -87,7 +87,7 @@ An AI system that pairs **Swin Transformers** with **LLMs** to analyze chest X-r
 - Fine-tunes **BioGPT** with **LoRA/PEFT** for resource-efficient report generation within a 6GB VRAM limit
 - **Tech:** Python, PyTorch, Swin Transformer, BioGPT, LoRA/PEFT, LangChain, FAISS, Grad-CAM, Svelte
 
-### 🧑‍🤝‍🧑 Multimodal Human Behaviour Analysis System
+### Multimodal Human Behaviour Analysis System
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square) ![FPS](https://img.shields.io/badge/Real--time-~30%20FPS-blueviolet?style=flat-square)
 
 A real-time system that analyzes human behaviour from facial expressions and speech signals.
